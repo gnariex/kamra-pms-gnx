@@ -20,7 +20,7 @@ function interpolate(template: string, vars?: Vars): string {
  * prefix is dropped. */
 function translated(source: string, language: string): string {
   const dictionary = dictionaryFor(language)
-  // Orin PMS (Gnariex): product name swapped on display; dictionary keys stay upstream's
+  // GnX PMS (Gnariex): product name swapped on display; dictionary keys stay upstream's
   return rebrand(Object.hasOwn(dictionary, source) ? dictionary[source] : source.replace(/^[a-z]+\|/, ""))
 }
 

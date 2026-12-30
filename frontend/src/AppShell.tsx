@@ -44,7 +44,7 @@ import {
   signInOptions,
 } from "./lib/api"
 import { asset } from "./lib/asset"
-import { BRAND } from "./lib/brand" // Orin PMS (Gnariex)
+import { BRAND } from "./lib/brand" // GnX PMS (Gnariex)
 import { useAuth } from "./lib/auth"
 import { subscribeRealtime } from "./lib/realtime"
 import { getTheme, setTheme } from "./lib/theme"
@@ -661,7 +661,7 @@ export default function AppShell() {
         </span>
       ) : (
         <span className="text-lg font-semibold tracking-tight text-zinc-900">
-          orin
+          GnX
           <span className="ml-1 align-middle text-[10px] font-semibold tracking-[0.2em] text-brand-600">
             PMS
           </span>

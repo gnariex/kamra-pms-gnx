@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState, type ReactNode } from "react"
 import { Link, useNavigate, useSearchParams } from "react-router-dom"
 import { serverError, signInOptions, updatePassword } from "../lib/api"
 import { asset } from "../lib/asset"
-import { BRAND } from "../lib/brand" // Orin PMS (Gnariex)
+import { BRAND } from "../lib/brand" // GnX PMS (Gnariex)
 import { useAuth } from "../lib/auth"
 import { useT, t as translate } from "../lib/i18n"
 import { Button } from "../components/ui/button"

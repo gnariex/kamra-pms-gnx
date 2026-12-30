@@ -1,8 +1,8 @@
-// Orin PMS branding (Gnariex). Orin PMS is based on Kamra PMS (Apache-2.0);
-// this file is new in the fork. See ORIN-NOTICE.md.
+// GnX PMS branding (Gnariex). GnX PMS is based on Kamra PMS (Apache-2.0);
+// this file is new in the fork. See GNX-NOTICE.md.
 
-export const BRAND = "Orin PMS"
-export const BRAND_SHORT = "Orin"
+export const BRAND = "GnX PMS"
+export const BRAND_SHORT = "GnX"
 export const BASED_ON = "based on Kamra PMS"
 
 // Product name on screen only. Kept as "Kamra": paid services run by the

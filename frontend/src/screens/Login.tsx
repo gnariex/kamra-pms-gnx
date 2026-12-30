@@ -6,7 +6,7 @@ import {
   type CodeStep, type SignInOptions,
 } from "../lib/api"
 import { asset } from "../lib/asset"
-import { BASED_ON, BRAND } from "../lib/brand" // Orin PMS (Gnariex)
+import { BASED_ON, BRAND } from "../lib/brand" // GnX PMS (Gnariex)
 import { Button } from "../components/ui/button"
 import { getSiteInfo, versionLabel } from "../lib/siteInfo"
 import { getLang, setLang, type Lang } from "../lib/dir"
