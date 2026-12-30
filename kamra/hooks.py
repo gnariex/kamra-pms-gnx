@@ -1,5 +1,6 @@
 app_name = "kamra"
-app_title = "Kamra"
+# Orin PMS (Gnariex): display names below; the app itself stays "kamra"
+app_title = "Orin PMS"
 app_publisher = "HeyKoala"
 app_description = (
 	"Open-source, AI-native hotel PMS — front desk, direct booking, "
@@ -27,7 +28,7 @@ add_to_apps_screen = [
 	{
 		"name": "kamra",
 		"logo": "/assets/kamra/kamra-mark.svg",
-		"title": "Kamra",
+		"title": "Orin PMS",
 		"route": "/kamra",
 	}
 ]

@@ -1,6 +1,7 @@
 import { useCallback, useSyncExternalStore } from "react"
 import { LANGS, getLang, offeredLangs, type LangDef } from "./dir"
 import { dictionaryFor } from "./locales"
+import { rebrand } from "./brand"
 
 export type Vars = Record<string, string | number>
 
@@ -19,7 +20,8 @@ function interpolate(template: string, vars?: Vars): string {
  * prefix is dropped. */
 function translated(source: string, language: string): string {
   const dictionary = dictionaryFor(language)
-  return Object.hasOwn(dictionary, source) ? dictionary[source] : source.replace(/^[a-z]+\|/, "")
+  // Orin PMS (Gnariex): product name swapped on display; dictionary keys stay upstream's
+  return rebrand(Object.hasOwn(dictionary, source) ? dictionary[source] : source.replace(/^[a-z]+\|/, ""))
 }
 
 /** Translate UI text; non-string React content and missing labels pass through. */

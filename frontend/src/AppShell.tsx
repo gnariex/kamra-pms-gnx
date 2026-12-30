@@ -44,6 +44,7 @@ import {
   signInOptions,
 } from "./lib/api"
 import { asset } from "./lib/asset"
+import { BRAND } from "./lib/brand" // Orin PMS (Gnariex)
 import { useAuth } from "./lib/auth"
 import { subscribeRealtime } from "./lib/realtime"
 import { getTheme, setTheme } from "./lib/theme"
@@ -435,7 +436,7 @@ export default function AppShell() {
     getSiteInfo().then((info) => {
       setBuild(versionLabel(info))
       setBrand({ name: info.brand_name ?? null, logo: info.brand_logo ?? null })
-      document.title = info.brand_name ? `${info.brand_name} · Kamra PMS` : "Kamra PMS"
+      document.title = info.brand_name ? `${info.brand_name} · ${BRAND}` : BRAND
     })
   }, [])
 
@@ -656,11 +657,11 @@ export default function AppShell() {
       {brand.name ? (
         <span className="min-w-0 leading-tight">
           <span className="block truncate text-sm font-semibold text-zinc-900">{brand.name}</span>
-          <span className="block text-[10px] font-semibold tracking-[0.2em] text-brand-600">KAMRA PMS</span>
+          <span className="block text-[10px] font-semibold tracking-[0.2em] text-brand-600">{BRAND.toUpperCase()}</span>
         </span>
       ) : (
         <span className="text-lg font-semibold tracking-tight text-zinc-900">
-          kamra
+          orin
           <span className="ml-1 align-middle text-[10px] font-semibold tracking-[0.2em] text-brand-600">
             PMS
           </span>

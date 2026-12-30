@@ -65,6 +65,13 @@ new Function("require", "exports", output)((name) => {
   if (name === "react") return require("react")
   if (name === "./dir") return { getLang: () => language }
   if (name === "./locales") return { dictionaryFor: (key) => dictionaries[key] ?? {} }
+  if (name === "./brand") { // Orin PMS (Gnariex): the real on-screen rename
+    const brand = {}
+    new Function("exports", ts.transpileModule(fs.readFileSync(path.join(root, "src/lib/brand.ts"), "utf8"), {
+      compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
+    }).outputText)(brand)
+    return brand
+  }
   throw new Error(`Unexpected translator import: ${name}`)
 }, api)
 assert.equal(api.t("Phone"), "Phone")

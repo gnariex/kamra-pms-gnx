@@ -6,6 +6,7 @@ import {
   type CodeStep, type SignInOptions,
 } from "../lib/api"
 import { asset } from "../lib/asset"
+import { BASED_ON, BRAND } from "../lib/brand" // Orin PMS (Gnariex)
 import { Button } from "../components/ui/button"
 import { getSiteInfo, versionLabel } from "../lib/siteInfo"
 import { getLang, setLang, type Lang } from "../lib/dir"
@@ -144,7 +145,7 @@ export default function Login(props: {
           </p>
         )}
         <div className="mb-6 flex flex-col items-center gap-2">
-          <img src={asset("kamra-mark.svg")} alt="Kamra" className="size-16" />
+          <img src={asset("kamra-mark.svg")} alt={BRAND} className="size-16" />
           <span
             className="text-2xl font-semibold tracking-[0.02em] text-[#1C3F38]"
             style={{ fontFamily: "Montserrat, ui-sans-serif, system-ui, sans-serif" }}
@@ -433,7 +434,7 @@ export default function Login(props: {
         )}
         {version && (
           <p className="mt-6 text-center text-[11px] text-[#6f7a71]">
-            Kamra PMS v{version}
+            {BRAND} v{version} · {BASED_ON}
           </p>
         )}
       </div>
