@@ -44,7 +44,7 @@ import {
   signInOptions,
 } from "./lib/api"
 import { asset } from "./lib/asset"
-import { BRAND } from "./lib/brand" // GnX PMS (Gnariex)
+import { BRAND, BRAND_SHORT } from "./lib/brand" // GnX PMS (Gnariex)
 import { useAuth } from "./lib/auth"
 import { subscribeRealtime } from "./lib/realtime"
 import { getTheme, setTheme } from "./lib/theme"
@@ -710,7 +710,7 @@ export default function AppShell() {
           className="px-2.5 pt-2 text-[11px] text-zinc-400"
           title={t("The Kamra version this site is running")}
         >
-          Kamra v{build}
+          {BRAND_SHORT} v{build}
         </p>
       ) : null}
     </>

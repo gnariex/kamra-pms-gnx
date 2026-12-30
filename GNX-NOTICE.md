@@ -15,8 +15,8 @@ Display branding only. Code, module, role and DocType names stay `kamra` /
 | --- | --- |
 | `frontend/src/lib/brand.ts` | New: product name "GnX PMS" and the on-screen rename |
 | `frontend/src/lib/i18n.ts` | Translated text passes through the rename |
-| `frontend/src/AppShell.tsx` | Sidebar wordmark and browser-tab title |
-| `frontend/src/screens/Login.tsx`, `UpdatePassword.tsx` | Logo alt text, version line "based on Kamra PMS" |
+| `frontend/src/AppShell.tsx` | Sidebar wordmark, version label and browser-tab title |
+| `frontend/src/screens/Login.tsx`, `UpdatePassword.tsx` | Wordmark, logo alt text, version line "based on Kamra PMS" |
 | `frontend/index.html`, `frontend/public/manifest.webmanifest` | Page title, app name |
 | `frontend/public/kamra-mark.svg`, `kamra/public/kamra-mark.svg`, `*.png` icons and logos | GnX mark replaces the Kamra mark |
 | `kamra/hooks.py` | App title in Frappe Desk |

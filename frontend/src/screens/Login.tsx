@@ -6,7 +6,7 @@ import {
   type CodeStep, type SignInOptions,
 } from "../lib/api"
 import { asset } from "../lib/asset"
-import { BASED_ON, BRAND } from "../lib/brand" // GnX PMS (Gnariex)
+import { BASED_ON, BRAND, BRAND_SHORT } from "../lib/brand" // GnX PMS (Gnariex)
 import { Button } from "../components/ui/button"
 import { getSiteInfo, versionLabel } from "../lib/siteInfo"
 import { getLang, setLang, type Lang } from "../lib/dir"
@@ -150,7 +150,7 @@ export default function Login(props: {
             className="text-2xl font-semibold tracking-[0.02em] text-[#1C3F38]"
             style={{ fontFamily: "Montserrat, ui-sans-serif, system-ui, sans-serif" }}
           >
-            kamra
+            {BRAND_SHORT}
             <span className="ml-1.5 align-middle text-[10px] font-semibold tracking-[0.4em] text-[#1E7B4F]">
               PMS
             </span>

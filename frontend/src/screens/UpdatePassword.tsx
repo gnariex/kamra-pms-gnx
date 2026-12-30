@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState, type ReactNode } from "react"
 import { Link, useNavigate, useSearchParams } from "react-router-dom"
 import { serverError, signInOptions, updatePassword } from "../lib/api"
 import { asset } from "../lib/asset"
-import { BRAND } from "../lib/brand" // GnX PMS (Gnariex)
+import { BRAND, BRAND_SHORT } from "../lib/brand" // GnX PMS (Gnariex)
 import { useAuth } from "../lib/auth"
 import { useT, t as translate } from "../lib/i18n"
 import { Button } from "../components/ui/button"
@@ -223,7 +223,7 @@ function Shell(props: { children: ReactNode }) {
             className="text-2xl font-semibold tracking-[0.02em] text-[#1C3F38]"
             style={{ fontFamily: "Montserrat, ui-sans-serif, system-ui, sans-serif" }}
           >
-            kamra
+            {BRAND_SHORT}
             <span className="ml-1.5 align-middle text-[10px] font-semibold tracking-[0.4em] text-[#1E7B4F]">
               PMS
             </span>
